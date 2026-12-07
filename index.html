@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>ArmandOS — Explicações de Física & Matemática</title>
+  <meta name="description" content="Explicações de Álgebra Linear, Cálculo e Física para universitários. Com Armando Gonçalves, Mestre em Engenharia Física pelo IST.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="desktop">
+    <!-- DESKTOP ICONS -->
+    <div class="desktop-icons">
+      <button class="icon" data-window="about">
+        <div class="icon-img">👤</div>
+        <span>Sobre Mim</span>
+      </button>
+      <button class="icon" data-window="subjects">
+        <div class="icon-img">📚</div>
+        <span>Disciplinas</span>
+      </button>
+      <button class="icon" data-window="pricing">
+        <div class="icon-img">💰</div>
+        <span>Preços</span>
+      </button>
+      <button class="icon" data-window="book">
+        <div class="icon-img">📅</div>
+        <span>Marcar Aula</span>
+      </button>
+      <button class="icon" data-window="calc">
+        <div class="icon-img">🧮</div>
+        <span>Calculadora</span>
+      </button>
+      <button class="icon" id="trash-icon">
+        <div class="icon-img">🗑️</div>
+        <span>Lixo</span>
+      </button>
+    </div>
+
+    <!-- HERO TEXT - Always visible on desktop -->
+    <div class="hero-text">
+      <h1>
+        <span class="hero-line">FÍSICA &</span>
+        <span class="hero-line hero-pink">MATEMÁTICA</span>
+        <span class="hero-sub">sem stress!</span>
+      </h1>
+      <div class="hero-badge">🏆 Prémio de Mérito Pedagógico @ IST</div>
+      <div class="hero-price">a partir de <span>20€</span>/hora</div>
+    </div>
+
+    <!-- WINDOWS -->
+    <div id="windows-container">
+      <!-- About Window -->
+      <div class="window" id="window-about" style="left: 50px; top: 80px;">
+        <div class="window-titlebar">
+          <span class="window-title">👤 Sobre Mim</span>
+          <div class="window-controls">
+            <button class="win-btn minimize">_</button>
+            <button class="win-btn close">×</button>
+          </div>
+        </div>
+        <div class="window-content">
+          <div class="about-header">
+            <div class="pixel-photo">
+              <img src="./assets/photos/armando-01.svg" alt="Armando">
+            </div>
+            <div class="about-intro">
+              <h2>Olá! Sou o Armando 👋</h2>
+              <p>Mestre em Engenharia Física Tecnológica pelo <strong>IST</strong>, Minor em AI.</p>
+              <p>Nota: <span class="highlight">17</span> | Tese: <span class="highlight">18/20</span></p>
+              <p>🎓 Diploma de Excelência Académica</p>
+            </div>
+          </div>
+          <div class="about-grid">
+            <div class="about-item">
+              <div class="pixel-frame">
+                <img src="./assets/photos/armando-03.svg" alt="Lab">
+              </div>
+              <span>🔬 Paris/LPP - Plasmas</span>
+            </div>
+            <div class="about-item">
+              <div class="pixel-frame wrestling-sprite"></div>
+              <span>🤼 Wrestling (Luta)</span>
+            </div>
+            <div class="about-item">
+              <div class="pixel-frame dance-sprite"></div>
+              <span>💃 Dança</span>
+            </div>
+            <div class="about-item">
+              <div class="pixel-frame">
+                <img src="./assets/photos/armando-04.svg" alt="Web">
+              </div>
+              <span>🎨 Web Designer</span>
+            </div>
+          </div>
+          <div class="about-extra">
+            <p>🧠 Investigação: Neurociência + AI (de-escalada de agressão)</p>
+            <p>💼 Tech Lead @ Surf Infinite (ML biomédico)</p>
+            <p>🎤 Workshop "Democratizing Sociology" @ MakerIST</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subjects Window -->
+      <div class="window" id="window-subjects" style="left: 400px; top: 120px;" hidden>
+        <div class="window-titlebar">
+          <span class="window-title">📚 Disciplinas</span>
+          <div class="window-controls">
+            <button class="win-btn minimize">_</button>
+            <button class="win-btn close">×</button>
+          </div>
+        </div>
+        <div class="window-content">
+          <div class="subject-list">
+            <div class="subject-item">
+              <div class="subject-icon">∑</div>
+              <div>
+                <h3>Matemática</h3>
+                <p>Análise, Cálculo I, II e III, Álgebra Linear</p>
+              </div>
+            </div>
+            <div class="subject-item">
+              <div class="subject-icon">⚛</div>
+              <div>
+                <h3>Física</h3>
+                <p>Eletromagnetismo e Ótica, Termodinâmica, Física II</p>
+              </div>
+            </div>
+            <div class="subject-item">
+              <div class="subject-icon">🤖</div>
+              <div>
+                <h3>IA & Machine Learning</h3>
+                <p>Aprendizagem, Aprendizagem Profunda, Transformers & LLMs</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pricing Window -->
+      <div class="window" id="window-pricing" style="left: 200px; top: 200px;" hidden>
+        <div class="window-titlebar">
+          <span class="window-title">💰 Preços — SELECIONA O TEU PACK</span>
+          <div class="window-controls">
+            <button class="win-btn minimize">_</button>
+            <button class="win-btn close">×</button>
+          </div>
+        </div>
+        <div class="window-content arcade-pricing">
+          <div class="price-slots">
+            <div class="price-slot">
+              <div class="slot-header">AULA AVULSA</div>
+              <div class="slot-price">20€<small>/hora</small></div>
+              <div class="slot-note">a partir de</div>
+              <ul>
+                <li>✓ Sessão personalizada</li>
+                <li>✓ Online ou presencial</li>
+              </ul>
+              <a href="https://calendly.com/meet-armando/30min" class="slot-btn" target="_blank">SELECT</a>
+            </div>
+            <div class="price-slot featured">
+              <div class="slot-badge">★ POPULAR ★</div>
+              <div class="slot-header">PACK 5 AULAS</div>
+              <div class="slot-price">-5%</div>
+              <div class="slot-note">sobre preço base</div>
+              <ul>
+                <li>✓ 5% desconto</li>
+                <li>✓ Online ou presencial</li>
+              </ul>
+              <a href="https://calendly.com/meet-armando/30min" class="slot-btn" target="_blank">SELECT</a>
+            </div>
+            <div class="price-slot">
+              <div class="slot-header">PACK 10 AULAS</div>
+              <div class="slot-price">-10%</div>
+              <div class="slot-note">sobre preço base</div>
+              <ul>
+                <li>✓ 10% desconto</li>
+                <li>✓ Online ou presencial</li>
+              </ul>
+              <a href="https://calendly.com/meet-armando/30min" class="slot-btn" target="_blank">SELECT</a>
+            </div>
+          </div>
+          <p class="arcade-footer">INSERT COIN TO CONTINUE... ou marca uma aula!</p>
+        </div>
+      </div>
+
+      <!-- Book Window -->
+      <div class="window" id="window-book" style="left: 300px; top: 150px;" hidden>
+        <div class="window-titlebar">
+          <span class="window-title">📅 Marcar Aula</span>
+          <div class="window-controls">
+            <button class="win-btn minimize">_</button>
+            <button class="win-btn close">×</button>
+          </div>
+        </div>
+        <div class="window-content book-content">
+          <p class="book-text">Pronto para dominar a matéria?</p>
+          <a href="https://calendly.com/meet-armando/30min" class="arcade-btn" target="_blank" rel="noopener">
+            🎮 PRESS START 🎮
+          </a>
+          <div class="contact-info">
+            <p>📧 armandogoncalves2002@gmail.com</p>
+            <p>💼 <a href="https://www.linkedin.com/in/armando-goncalves" target="_blank">/in/armando-goncalves</a></p>
+            <p>💳 Pagamento: MB Way</p>
+            <p>📍 Online ou presencial (local a combinar)</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Calculator Window -->
+      <div class="window" id="window-calc" style="left: 500px; top: 50px;" hidden>
+        <div class="window-titlebar">
+          <span class="window-title">🧮 Calculadora</span>
+          <div class="window-controls">
+            <button class="win-btn minimize">_</button>
+            <button class="win-btn close">×</button>
+          </div>
+        </div>
+        <div class="window-content calc-content">
+          <input type="text" id="calc-display" value="0" readonly>
+          <div class="calc-buttons">
+            <button class="calc-btn" data-val="7">7</button>
+            <button class="calc-btn" data-val="8">8</button>
+            <button class="calc-btn" data-val="9">9</button>
+            <button class="calc-btn op" data-val="+">+</button>
+            <button class="calc-btn" data-val="4">4</button>
+            <button class="calc-btn" data-val="5">5</button>
+            <button class="calc-btn" data-val="6">6</button>
+            <button class="calc-btn op" data-val="-">−</button>
+            <button class="calc-btn" data-val="1">1</button>
+            <button class="calc-btn" data-val="2">2</button>
+            <button class="calc-btn" data-val="3">3</button>
+            <button class="calc-btn op" data-val="*">×</button>
+            <button class="calc-btn" data-val="0">0</button>
+            <button class="calc-btn" id="calc-clear">C</button>
+            <button class="calc-btn" id="calc-equals">=</button>
+            <button class="calc-btn op" data-val="/">÷</button>
+          </div>
+          <div id="calc-joke" class="calc-joke"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STICKERS CONTAINER (for Matter.js) -->
+    <div id="stickers-container"></div>
+
+    <!-- TASKBAR -->
+    <div class="taskbar">
+      <button class="start-btn" id="start-btn">
+        <span class="start-icon">⚡</span>
+        <span>Armando</span>
+      </button>
+      <div class="taskbar-windows" id="taskbar-windows"></div>
+      <div class="taskbar-right">
+        <button class="sound-toggle" id="sound-toggle" title="Som">🔇</button>
+        <div class="taskbar-clock" id="clock">00:00</div>
+      </div>
+    </div>
+
+    <!-- START MENU -->
+    <div class="start-menu" id="start-menu" hidden>
+      <div class="start-header">ArmandOS v1.0</div>
+      <button class="start-item" data-window="about">👤 Sobre Mim</button>
+      <button class="start-item" data-window="subjects">📚 Disciplinas</button>
+      <button class="start-item" data-window="pricing">💰 Preços</button>
+      <button class="start-item" data-window="book">📅 Marcar Aula</button>
+      <button class="start-item" data-window="calc">🧮 Calculadora</button>
+      <div class="start-footer">
+        <a href="https://mr-arpg.github.io/portefolio/" target="_blank">🎨 Portfolio</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MOBILE VERSION -->
+  <div id="mobile-home">
+    <div class="mobile-status">
+      <span>ArmandOS</span>
+      <span id="mobile-clock">00:00</span>
+    </div>
+    <div class="mobile-hero">
+      <h1>FÍSICA & MATEMÁTICA</h1>
+      <p class="mobile-sub">sem stress!</p>
+      <p class="mobile-price">20€/hora</p>
+    </div>
+    <div class="mobile-apps">
+      <button class="app-icon" data-app="about">
+        <span class="app-emoji">👤</span>
+        <span>Sobre</span>
+      </button>
+      <button class="app-icon" data-app="subjects">
+        <span class="app-emoji">📚</span>
+        <span>Disciplinas</span>
+      </button>
+      <button class="app-icon" data-app="pricing">
+        <span class="app-emoji">💰</span>
+        <span>Preços</span>
+      </button>
+      <button class="app-icon" data-app="book">
+        <span class="app-emoji">📅</span>
+        <span>Marcar</span>
+      </button>
+    </div>
+    <div class="mobile-dock">
+      <a href="mailto:armandogoncalves2002@gmail.com" class="dock-btn">📧</a>
+      <a href="https://calendly.com/meet-armando/30min" class="dock-btn main" target="_blank">🎮</a>
+      <a href="https://www.linkedin.com/in/armando-goncalves" class="dock-btn" target="_blank">💼</a>
+    </div>
+  </div>
+
+  <!-- MOBILE APP SCREENS -->
+  <div id="mobile-app" class="mobile-app" hidden>
+    <div class="app-header">
+      <button class="app-back">← Back</button>
+      <span class="app-title"></span>
+    </div>
+    <div class="app-content" id="app-content"></div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
